@@ -1,1 +1,3 @@
+[Home](home)
+
 [Installation](installation)

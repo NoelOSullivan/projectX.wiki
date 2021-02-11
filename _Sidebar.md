@@ -1,3 +1,3 @@
-[Overview](overview)
+[Home](home)
 
 [Installation](installation)

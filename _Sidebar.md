@@ -1,5 +1,4 @@
 [Home](home)  
-[Installation](installation)  
 [Environment]()  
 [Graphic Sources]()  
 [Animation View(AV)]()  

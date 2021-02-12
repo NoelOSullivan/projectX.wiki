@@ -1,7 +1,5 @@
-Image : NodeJS
+**Image :** JPG, PNG
 
-Front end : ReactJS
+**Video** : Play files and Stream live video
 
-3D in the canvas : BabylonJS
-
-2D in the canvas : PixiJS
+**Opensource Javascript** : Examples - Starfield, Tubes, Fractals, Clouds, 3D models...
